@@ -24,7 +24,7 @@
 
 ### 1. Mission Control & Command Interface
 The central mission control interface provides real-time hardware telemetry status (NVIDIA GeForce RTX 3050 CUDA layer integration), Ollama model configurations, and direct access to the **ARGUS AI Socio-Rescue Command & Dispatch Chatbot**.
-![Dashboard Overview](assets/Dashboard-overview.png)
+![Dashboard Overview](assets/dashboard-overview.png)
 
 ### 2. NVIDIA Expert Compute Detections
 Leveraging high-speed neural network inference (`yolov8n.pt` / `yolov8m.pt`), the system processes ingested geospatial feed data to isolate, track, and classify critical assets such as human survivors, ground vehicles, amphibious vessels, and structural hazards in real time.
